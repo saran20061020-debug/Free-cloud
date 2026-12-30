@@ -1,0 +1,6 @@
+{
+  "name": "FreeCloud",
+  "description": "Cloud file manager with dashboard stats, folders, sharing, recent activity, favorites, trash, and storage overview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
